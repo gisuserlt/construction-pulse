@@ -1,0 +1,440 @@
+{
+  "version": "0.3",
+  "kind": "app",
+  "generatedAt": "2026-12-03T11:08:25.593Z",
+  "item": {
+    "title": "Construction Pulse",
+    "subtitle": "Vilnius"
+  },
+  "map": {
+    "type": "webmap",
+    "path": "./map.json"
+  },
+  "app": {
+    "template": "nova-app",
+    "preset": "dashboard",
+    "showHeader": true,
+    "theme": {
+      "mode": "dark",
+      "accent": "default",
+      "design": {
+        "schemaVersion": 1,
+        "id": "charter",
+        "name": "Charter",
+        "source": {
+          "kind": "built-in"
+        },
+        "sourceSha256": "87896dc5decb0d5474716a44ea02076e68cf7e22b6e26a9ec0adc21fd7fde653",
+        "guidance": "# Charter\n\n## Overview\n\nFor public bodies and the people they serve: agencies, councils, permits, zoning, public facilities, safety and elections. The reader expects to trust what the page says and to find the rule or the office that applies. Official without being stiff: plain language, clear structure, one blue.\n\n## Colors\n\nWhite surfaces on a cool grey page with a single civic blue for actions, links and the selected feature. The header is a dark navy band in light mode and a blue band in dark mode. Blue is the only brand color; status colors mark what is closed, pending or approved.\n\n## Typography\n\nOne plain system sans in regular and semibold, at a compact size. Titles are sentence case. Use the names the public uses for a place and the names the agency uses for a status, and say which office is responsible. Content a behavior draws inherits the page's font and size.\n\n## Layout\n\nFavor a docked panel that leads with the district or service selector and follows with the applicable records.\n\n## Elevation & Depth\n\nFlat. Panels are cut from the page by a hairline; floating panels are opaque with no blur, so nothing behind them distracts from an official statement.\n\n## Shapes\n\nSmall, even corners on controls and blocks. Chips stay fully round.\n\n## Components\n\n- **KPI:** totals the public asks for, each with its date: open permits, facilities within reach, cases this month.\n- **List:** sites, cases or offices, with the address or the status as the subtitle.\n- **Selector:** chips for a category or a level; `steps` for an ordered sequence such as dates or phases.\n- **Chart:** sorted bars to rank, a donut only for parts of one whole.\n- **Buttons:** one primary action in a panel, labeled with a short verb.\n\n## Map\n\nA light gray or streets basemap keeps boundaries and facilities legible. Draw districts with outlines rather than heavy fills, and label what a symbol is in a short `legend`.\n\n## Do's and Don'ts\n\n- Do date every figure and name its source.\n- Do keep one primary action per panel.\n- Don't use blue for decoration.\n- Don't abbreviate an agency or a status the public would not know.",
+        "tokens": {
+          "light": {
+            "background": "#eff3f8",
+            "surface": "#ffffff",
+            "surfaceRaised": "#e3e8ef",
+            "foreground": "#111825",
+            "foregroundMuted": "#4d5562",
+            "border": "#c2c8cf",
+            "accent": "#0462d3",
+            "accentHover": "#0456ba",
+            "accentActive": "#034aa0",
+            "accentLabel": "#f8fbfe",
+            "chrome": "#121823",
+            "chromeText": "#e3e8ee",
+            "chromeAccent": "#75b4ff"
+          },
+          "dark": {
+            "background": "#0b0f17",
+            "surface": "#121823",
+            "surfaceRaised": "#1e2532",
+            "foreground": "#e3e8ee",
+            "foregroundMuted": "#939ca9",
+            "border": "#2d3645",
+            "accent": "#75b4ff",
+            "accentHover": "#86bdff",
+            "accentActive": "#96c6ff",
+            "accentLabel": "#0b1220",
+            "chrome": "#0040bb",
+            "chromeText": "#f8fbfe"
+          },
+          "typography": {
+            "fontFamily": "\"Segoe UI\", \"Helvetica Neue\", Arial, \"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+            "bodySize": 13,
+            "headingSize": 15,
+            "titleSize": 24,
+            "lineHeight": 1.45,
+            "titleWeight": 600,
+            "titleLetterSpacing": -0.02
+          },
+          "spacing": {
+            "gap": 10,
+            "padding": 16
+          },
+          "radius": 6,
+          "overlay": {
+            "opacity": 0.97,
+            "blur": 0
+          },
+          "chart": {
+            "light": [
+              "#0462d3",
+              "#b18406",
+              "#350d5d",
+              "#6b7f09",
+              "#a663ac",
+              "#148a53",
+              "#b34f60",
+              "#0e919c"
+            ],
+            "dark": [
+              "#75b4ff",
+              "#d8a942",
+              "#7260cb",
+              "#a7bd58",
+              "#cc87d2",
+              "#63c98e",
+              "#f78d9b",
+              "#05cbc6"
+            ]
+          },
+          "style": {
+            "panels": "rail"
+          }
+        }
+      },
+      "overrides": {
+        "light": {
+          "chrome": "#296073",
+          "chromeText": "#f8fbfe",
+          "chromeAccent": "#f8fbfe"
+        },
+        "dark": {
+          "accent": "#3596b5",
+          "accentHover": "#53a6c0",
+          "chrome": "#296073",
+          "chromeText": "#f8fbfe",
+          "chromeAccent": "#f8fbfe"
+        }
+      }
+    },
+    "layout": {
+      "header": {
+        "hidden": false,
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "pulse-kpis"
+          }
+        ]
+      },
+      "left": {
+        "hidden": false,
+        "width": "290px",
+        "title": "Controls",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "pulse-controls"
+          }
+        ]
+      },
+      "right": {
+        "hidden": false,
+        "width": "440px",
+        "title": "Analytics",
+        "collapsed": false,
+        "blocks": [
+          {
+            "type": "customMount",
+            "id": "pulse-analysis"
+          },
+          {
+            "type": "customMount",
+            "id": "pulse-records"
+          }
+        ]
+      }
+    },
+    "layoutMode": "docked",
+    "widgets": [
+      {
+        "id": "pulse-home",
+        "type": "home",
+        "slot": "top-left",
+        "config": {}
+      },
+      {
+        "id": "pulse-legend",
+        "type": "legend",
+        "slot": "bottom-left",
+        "config": {}
+      },
+      {
+        "id": "default-layer-list",
+        "type": "layerList",
+        "slot": "top-right",
+        "config": {}
+      },
+      {
+        "id": "default-basemap-gallery",
+        "type": "basemapGallery",
+        "slot": "top-right",
+        "config": {}
+      }
+    ],
+    "interactions": [],
+    "elementStyles": [
+      {
+        "id": "hide-app-subtitle",
+        "selector": "#app-subtitle",
+        "declarations": {
+          "display": "block"
+        }
+      },
+      {
+        "id": "selected-navigation-buttons",
+        "selector": "#app-mount-pulse-controls #pulse-tab-statybos[appearance=\"solid\"], #app-mount-pulse-controls #pulse-tab-comparison[appearance=\"solid\"], #app-mount-pulse-controls #pulse-tab-history[appearance=\"solid\"]",
+        "declarations": {
+          "--calcite-color-brand": "#3596b5"
+        }
+      },
+      {
+        "id": "load-button-color",
+        "selector": "#pulse-load",
+        "declarations": {
+          "--calcite-color-brand": "#adc5cf",
+          "--calcite-color-brand-hover": "#b9ced6"
+        }
+      },
+      {
+        "id": "all-buttons-hover-colors",
+        "selector": "#app-region-left calcite-button, #app-region-right calcite-button, #app-region-header calcite-button, #app-region-footer calcite-button",
+        "declarations": {
+          "--calcite-color-brand-hover": "color-mix(in srgb, var(--calcite-color-brand) 85%, white 15%)",
+          "--calcite-color-foreground-2": "color-mix(in srgb, var(--calcite-color-foreground-1) 90%, white 10%)"
+        }
+      },
+      {
+        "id": "navigation-button-matching-colors",
+        "selector": "#app-mount-pulse-controls #pulse-tab-statybos, #app-mount-pulse-controls #pulse-tab-comparison, #app-mount-pulse-controls #pulse-tab-history",
+        "declarations": {
+          "--calcite-color-brand": "#3596b5"
+        }
+      },
+      {
+        "id": "reset-button-color",
+        "selector": "#pulse-reset",
+        "declarations": {
+          "--calcite-color-brand": "#3596b5"
+        }
+      },
+      {
+        "id": "banner-title-size",
+        "selector": "#app-title",
+        "declarations": {
+          "font-size": "28px",
+          "line-height": "1.2"
+        }
+      },
+      {
+        "id": "hide-permit-status",
+        "selector": "#app-mount-pulse-controls > p#pulse-status",
+        "declarations": {
+          "display": "none"
+        }
+      }
+    ],
+    "behaviors": [
+      {
+        "id": "disable-map-popups",
+        "label": "Žemėlapis be iškylančių langų",
+        "bundlePath": "./runtime/behaviors/disable-map-popups-ef98e05c7d3bc909.js",
+        "sourceSha256": "ef98e05c7d3bc909c3d7023c6ae8d268ae22854cc9a6dd75f6c7ad1d47c46ba5",
+        "modulePaths": [],
+        "config": {},
+        "mounts": [],
+        "ownedLayerIds": [],
+        "interactions": [],
+        "installedAt": "2026-12-03T13:25:42.402Z"
+      },
+      {
+        "id": "vilnius-pulse",
+        "label": "Construction overview, district comparison and permit information",
+        "bundlePath": "./runtime/behaviors/vilnius-pulse-5dfe5b94b075a8b9.js",
+        "sourceSha256": "5dfe5b94b075a8b9bc4b6848e609785d747434c59c2ce8d1442a7f48a8d63c74",
+        "modulePaths": [
+          "esri/Graphic",
+          "esri/geometry/operators/intersectsOperator",
+          "esri/geometry/operators/unionOperator"
+        ],
+        "config": {
+          "translations": {
+            "STATYBOS": "CONSTRUCTION",
+            "SENIŪNIJŲ PALYGINIMAS": "DISTRICT COMPARISON",
+            "LEIDIMŲ INFORMACIJA": "PERMIT INFORMATION",
+            "Įkelti Vilniaus duomenis": "Load Vilnius data",
+            "InfoStatyba ir 21 Vilniaus seniūnijos riba. Įkelkite duomenis analizei.": "InfoStatyba and 21 Vilnius district boundaries. Load data to start.",
+            "Nuo metų": "From year",
+            "Iki metų": "To year",
+            "Seniūnija": "District",
+            "Visas Vilnius": "All Vilnius",
+            "Statybos rūšis": "Construction type",
+            "Visos rūšys": "All construction types",
+            "Statinio paskirtis": "Structure use",
+            "Visos paskirtys": "All uses",
+            "Statinio kategorija": "Structure category",
+            "Visos kategorijos": "All categories",
+            "Dabartinis dokumento statusas": "Current document status",
+            "Visi statusai": "All statuses",
+            "Seniūnija A": "District A",
+            "Seniūnija B": "District B",
+            "Įkelkite duomenis": "Load data",
+            "Reitingo rodiklis": "Ranking metric",
+            "Projektų skaičius": "Project count",
+            "Projektai / km²": "Projects / km²",
+            "Sukeisti A ir B": "Swap A and B",
+            "Atkurti filtrus": "Reset filters",
+            "Šaltiniai ir skaičiavimo taisyklės": "Sources and methodology",
+            "Šaltinis: InfoStatyba (VDA). Ribos: „Vilniaus seniūnijos“, sisp.tss; dabartinės ribos visiems metams.": "Source: InfoStatyba (State Data Agency). Boundaries: Vilnius districts, sisp.tss; current boundaries used for all years.",
+            "Laikas – dokumento registracijos data, ne projekto metai ir ne patvirtinta išdavimo data. Dokumentų kodai: ": "Time is based on document registration date, not project year or verified issue date. Document codes: ",
+            ". Visi esami statusai įtraukiami, kol nepasirinktas filtras.": ". All current statuses are included unless filtered.",
+            "Leidimų dokumentai: unikalus projekto ID + kodas + registracijos numeris (darbinė taisyklė). Tuščias numeris neskaičiuojamas. Projektai ir statiniai: unikalūs netušti ID. Be geometrijos įrašai nepatenka į teritorinę analizę.": "Permit documents: unique project ID + document code + registration number (working rule). Blank numbers are excluded. Projects and structures: distinct non-empty IDs. Records without geometry are excluded from spatial analysis.",
+            "Projektas gali būti keliose kategorijose, metuose ar seniūnijose. Sumos neprivalo sutapti su miesto unikaliu skaičiumi. Žemėlapyje – viena statinio–projekto vieta; neturint statinio ID – viena projekto vieta. Leidimas neįrodo statybos pradžios ar pabaigos.": "A project can appear in multiple categories, years or districts. Totals may differ from the citywide distinct count. The map shows one structure–project location, or one project location if the structure ID is missing. A permit does not establish that construction has started or finished.",
+            "Atranka pagal geometriją. Adresas gali nesutapti su vieta; neatitikimai netaisomi.": "Selection uses geometry. Addresses may not match locations; discrepancies are not corrected.",
+            "Pokytis = (Iki − Nuo) / Nuo × 100 %, tie patys filtrai. Vienodi metai: 0 %. Nulinė bazė: procentas neskaičiuojamas. Nepilni 2026 m. lyginami su visais pradiniais metais ir pažymimi.": "Change = (To − From) / From × 100%, with identical filters. Same year: 0%. A zero baseline has no percentage change. Incomplete 2026 data is compared with the full starting year and flagged.",
+            "Projektų sąrašas": "Project list",
+            "Adresas, projekto pavadinimas, ID arba registracijos numeris": "Address, project name, ID or registration number",
+            "Projekto istorija": "Permit information",
+            "Seniūnijų palyginimas": "District comparison",
+            "Statybų apžvalga": "Construction overview",
+            "Įkelkite duomenis rodikliams matyti.": "Load data to see indicators.",
+            "Projektai": "Projects",
+            "Statiniai": "Structures",
+            "Leidimų dokumentai": "Permit documents",
+            "Unikalūs projekto ID": "Distinct project IDs",
+            "Unikalūs statinio ID": "Distinct structure IDs",
+            "Darbinis raktas: projektas + kodas + numeris": "Working key: project + code + number",
+            "Projektų pokytis ": "Project change ",
+            "Išvalyti seniūnijų pasirinkimą": "Clear district selection",
+            "Projektai pagal registracijos metus": "Projects by registration year",
+            "Projektai pagal statybos rūšį": "Projects by construction type",
+            "Statiniai pagal paskirtį · 10 didžiausių grupių": "Structures by use · Top 10",
+            "Statiniai pagal kategoriją": "Structures by category",
+            "Pasirinkite seniūnijas A ir B. Kai pasirinkimas išvalytas, žemėlapyje rodomas visas Vilnius.": "Select districts A and B. Clearing the selection shows all Vilnius.",
+            "Projektų dinamika pagal metus": "Projects by year",
+            "A ir B seniūnijų projektų metinė dinamika": "Annual project trends for districts A and B",
+            "Statybos rūšys · A / B": "Construction types · A / B",
+            "Statinių paskirtys · A / B": "Structure uses · A / B",
+            "Seniūnijų reitingas · projektai / km²": "District ranking · projects / km²",
+            "Seniūnijų reitingas · projektai": "District ranking · projects",
+            "Reitingas keičia B. Plotas apima visą seniūniją.": "Selecting a ranking entry changes B. Area covers the entire district.",
+            "Plotas nežinomas": "Area unknown",
+            "Rodyti projektus": "Show projects",
+            "Įkelkite duomenis sąrašui.": "Load data to view the list.",
+            "Pagal filtrus projektų nerasta.": "No projects match the filters.",
+            "Pagal filtrus duomenų nėra.": "No data matches the filters.",
+            "Ankstesni": "Previous",
+            "Kiti": "Next",
+            "Pasirinkite projektą sąraše arba statinį žemėlapyje.": "Select a project in the list or a structure on the map.",
+            "Grįžti į analizę": "Back to analysis",
+            "Susiję statiniai": "Related structures",
+            "Rodomi pirmi 40 statinių; kitą pasirinkite statinio filtre.": "Showing the first 40 structures.",
+            "Rodomi pirmi 150 dokumentų. Susiaurinkite vietinius filtrus.": "Showing the first 150 documents.",
+            "Įrašo tekstas nepateiktas.": "No record text provided.",
+            "Įrašo data: ": "Record date: ",
+            " · projekto metai ": " · project year ",
+            "Projektas ": "Project ",
+            "Statinys ": "Structure ",
+            "Nr. ": "No. ",
+            "Data nenurodyta": "Date not provided",
+            "Nepasirinkta": "Not selected",
+            "Nenurodyta": "Not specified",
+            "Neskaičiuojama": "Not calculated",
+            "Kraunamos seniūnijų ribos…": "Loading district boundaries…",
+            "Kraunami leidimų įrašai: ": "Loading permit records: ",
+            "Gauta tik dalis įrašų; rodikliai neskaičiuojami. Bandykite įkelti iš naujo.": "Only some records were received; indicators were not calculated. Please reload.",
+            "Duomenų įkėlimas nepavyko: ": "Data loading failed: ",
+            "Atnaujinti duomenis": "Refresh data",
+            "Nepavyko įkelti projekto istorijos: ": "Could not load project documents: ",
+            "Kraunama projekto ": "Loading project ",
+            " istorija…": " documents…",
+            " leidimų įrašų · ": " permit records · ",
+            " seniūnija · registracijos iki ": " districts · registered through ",
+            " projektų / km²": " projects / km²",
+            " projektų": " projects",
+            " projektai": " projects",
+            " statiniai · ": " structures · ",
+            " dokumentai": " documents",
+            " m. duomenys iki ": " data through ",
+            " (nepilni metai)": " (incomplete year)",
+            " · bazė lygi nuliui": " · zero baseline",
+            "— Projektai · — Statiniai · — Leidimų dokumentai · — Pokytis": "— Projects · — Structures · — Permit documents · — Change",
+            "Galiojantis": "Valid",
+            "Negaliojantis": "Invalid",
+            "Užregistruotas": "Registered",
+            "Naujo statinio statyba": "New construction",
+            "Statinio rekonstravimas": "Reconstruction",
+            "Statinio kapitalinis remontas": "Major repair",
+            "Statinio paprastasis remontas": "Minor repair",
+            "Statinio griovimas": "Demolition",
+            "Ypatingasis": "Special category",
+            "Neypatingasis": "Non-special category",
+            "Nesudėtingasis": "Simple structure"
+          }
+        },
+        "mounts": [
+          "pulse-controls",
+          "pulse-kpis",
+          "pulse-analysis",
+          "pulse-records"
+        ],
+        "ownedLayerIds": [
+          "pulse-sites"
+        ],
+        "interactions": [
+          {
+            "id": "pulse-site-click",
+            "trigger": {
+              "type": "feature-click",
+              "layerId": "pulse-sites"
+            },
+            "actionId": "pulse-open-feature"
+          },
+          {
+            "id": "pulse-district-click",
+            "trigger": {
+              "type": "map-click"
+            },
+            "actionId": "pulse-map-district"
+          }
+        ],
+        "installedAt": "2026-12-07T07:31:20.592Z"
+      }
+    ]
+  },
+  "nova": {
+    "basename": "764576f3-c059-4467-b95b-c3a09fa93e53",
+    "presentationMode": "app",
+    "ownedGraphicsLayerIds": [],
+    "origin": {
+      "portalUrl": "https://hb.maps.arcgis.com",
+      "mapId": "output-2b422d3e-eac7-4a60-9cce-5ade57cf3522",
+      "mapName": "New Conversation",
+      "viewMode": "2d",
+      "capturedAt": "2026-12-03T12:31:05.856Z",
+      "sourceItem": {
+        "itemId": "8c38cd08d8464f50beb82dbd8d114c38",
+        "portalUrl": "https://hb.maps.arcgis.com"
+      }
+    },
+    "sourceSelection": {
+      "mode": "all"
+    },
+    "unsupportedLayers": [],
+    "degradedFeatures": [],
+    "notes": [
+      "Opened from portal item 8c38cd08d8464f50beb82dbd8d114c38 at https://hb.maps.arcgis.com/sharing/rest."
+    ]
+  }
+}
